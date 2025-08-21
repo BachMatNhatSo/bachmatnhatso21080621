@@ -1,0 +1,5 @@
+{
+  "name": "Version 3.2",
+  "description": "Version 3.2\n- fix lỗi xoay key \n- fix quên trạng thái\nVersion 3.1\n- cập nhật lại cách trạng thái hoạt động tái sử dụng và hạn chế  tạo thêm các trạng thái thừa, tự xóa các trạng thái vĩnh viễn nếu thực hiện đúng điều kiện yêu cầu\n- dời vị trí của sáng tạo năng lực vào trong sổ tay kỹ năng\n- thêm tính năng sửa/xóa thuộc tính \n- thêm chức năng tạo thuộc tính và năng lực cho người dùng\n- các thuộc tính ảnh hưởng liền khi vừa được tạo\n- thông tin thuộc tính nào không thích thì bỏ trống\nVersion 3.0\n- fix NPC bị rỗng tính cách\n- fix các trạng thái không ổn định, có ảnh hưởng hơn \nVersion 2.9\n- Thay đổi về cơ chế trạng thái của game\n- Hiệu chỉnh lại prompts\n- Fix xoay tua key API\n- Fix quên cập nhật NPC",
+  "requestFramePermissions": []
+}
